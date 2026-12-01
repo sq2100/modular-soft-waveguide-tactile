@@ -1,0 +1,5 @@
+block_1_row,block_1_F0,block_1_Fx,block_1_Fy,block_1_Fz,block_2_row,block_2_F0,block_2_Fx,block_2_Fy,block_2_Fz
+F0,252,1,10,2,F0,1016,5,32,10
+Fx,2,53,0,2,Fx,7,214,0,8
+Fy,7,1,60,2,Fy,62,0,217,2
+Fz,2,4,3,55,Fz,13,14,7,218
